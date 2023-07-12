@@ -8,7 +8,7 @@
 + [Domain](https://github.com/GoOnThat/GoOnThat/wiki/Domain-Design)
   
 ## DB
-+ [DB Design](https://github.com/GoOnThat/GoOnThat/wiki/DB-DESIGN)
++ [ERD](https://github.com/GoOnThat/GoOnThat/wiki/DB-DESIGN)
 + [MyBatis+Srping](https://lifere.tistory.com/117)
  
 ## Reference
