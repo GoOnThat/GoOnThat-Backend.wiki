@@ -10,6 +10,7 @@
 ## DB
 + [ERD](https://github.com/GoOnThat/GoOnThat/wiki/DB-DESIGN)
 + [MyBatis+Srping](https://lifere.tistory.com/117)
++ [JPA}(https://dbjh.tistory.com/77)
  
 ## Reference
 + [Layered Architecture](https://velog.io/@hanblueblue/%EB%B2%88%EC%97%AD-Layered-Architecture)
