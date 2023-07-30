@@ -6,6 +6,7 @@
 ## Design
 + [Figma](https://github.com/GoOnThat/GoOnThat/wiki/FIGMA)
 + [Domain](https://github.com/GoOnThat/GoOnThat/wiki/Domain-Design)
++ [MIRO]()
   
 ## DB
 + [ERD](https://github.com/GoOnThat/GoOnThat/wiki/DB-DESIGN)
