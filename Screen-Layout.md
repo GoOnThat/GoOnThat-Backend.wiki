@@ -4,11 +4,13 @@
 --
 ## 회원가입
 
-![회원가입](https://github.com/GoOnThat/GoOnThat/assets/125876896/fee6d67f-6a90-44ea-bcc7-6076c93b690d)
+![회원가입](https://github.com/GoOnThat/GoOnThat/assets/125876896/e8a6e2c0-e137-4a7a-80e6-b1c4ac5a6435)
+
 --
 ## 로그인
+![로그인](https://github.com/GoOnThat/GoOnThat/assets/125876896/ef8adc64-89df-4772-a751-f1a5ff9f00c8)
 
-![로그인](https://github.com/GoOnThat/GoOnThat/assets/125876896/660da126-1bb8-4021-baa9-ff46e87f273f)
+
 --
 ## 자유게시판
 
